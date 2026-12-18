@@ -1,0 +1,50 @@
+publiccodeYmlVersion: "0.8"
+name: Typed Array
+url: https://github.com/minvws/icore-php-typearray
+softwareType: library
+developmentStatus: stable
+
+platforms:
+  - web
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Typed Array
+    shortDescription: >-
+      PHP library providing runtime-checked, typed access to values in PHP
+      arrays.
+    longDescription: |
+      Typed Array provides runtime-checked access to values in PHP arrays. It
+      uses Symfony PropertyAccess paths to read nested data and returns values
+      with explicit PHP types. This is useful when working with decoded JSON or
+      other arrays containing mixed values. The package validates values when
+      they are read and does not cast them to the requested type. An optional
+      Doctrine DBAL type stores a TypeArray as JSON.
+    documentation: https://github.com/minvws/icore-php-typearray#readme
+    features:
+      - Typed getters for string, int, float, bool and nested arrays
+      - Symfony PropertyAccess paths for nested values
+      - Default and nullable values
+      - Creation from JSON and JSON serialization
+      - Optional Doctrine DBAL type
+
+legal:
+  license: BSD-3-Clause
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
