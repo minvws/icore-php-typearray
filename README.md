@@ -1,4 +1,4 @@
-# Typed Array
+# Typed Array (minvws/icore-php-typearray)
 
 Typed Array provides runtime-checked access to values in PHP arrays. It uses
 [Symfony PropertyAccess](https://symfony.com/doc/current/components/property_access.html)
@@ -8,12 +8,15 @@ This is useful when working with decoded JSON or other arrays containing
 `mixed` values. The package validates values when they are read and does not
 cast them to the requested type.
 
-## Dependencies
+## Installation
+
+### Requirements
 
 - PHP `^8.2`
 - Symfony PropertyAccess `^6.0`, `^7.0`, or `^8.0`
+- Optional: Doctrine DBAL, for the `type_array` Doctrine type
 
-## Installation
+### Install
 
 Install the package with Composer:
 
@@ -21,7 +24,9 @@ Install the package with Composer:
 composer require minvws/icore-php-typearray
 ```
 
-## Quick start
+## Usage
+
+### Quick start
 
 ```php
 <?php
@@ -57,8 +62,6 @@ respectively.
 
 The examples below use the Composer autoloader and `TypeArray` import from this
 quick start.
-
-## Usage
 
 ### Reading typed values
 
@@ -206,7 +209,7 @@ try {
 }
 ```
 
-## Doctrine DBAL
+### Doctrine DBAL
 
 The package includes the optional `type_array` type for Doctrine DBAL. Install
 DBAL separately when using this integration:
@@ -238,17 +241,25 @@ Install the development dependencies:
 composer install
 ```
 
-## Testing
-
 Run the coding-style checks, static analysis, and unit tests with:
 
 ```shell
 composer test
 ```
 
+## Contributing
+
+If you encounter any issues or have suggestions for improvements, please open an issue or submit a pull
+request on the [GitHub repository](https://github.com/minvws/icore-php-typearray). For non-trivial changes, we recommend
+opening an issue first so we can discuss your planned changes. This increases the chance that your pull
+request will be accepted.
+
 ## License
 
-This package is available under the [BSD 3-Clause License](LICENSE).
+This package is available under the [BSD 3-Clause License](./LICENSE).
+
+This repository follows the [REUSE Specification](https://reuse.software/spec-3.3/).
+See [REUSE.toml](./REUSE.toml) for details.
 
 ## Part of iCore
 
